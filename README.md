@@ -71,7 +71,7 @@
 
 ## 💼 Experience & Internships
 
-- **Full Stack Software Engineering Intern** | Skyy Tech LLC *(New York, USA - Remote | Nov 2026 - Present)*
+- **Full Stack Software Engineering Intern** | Skyy Tech LLC *(New York, USA - Remote | Nov 2026 - December 2026)*
   - Engineered responsive React.js and TypeScript frontend architecture, building reusable components, shared design tokens, and consistent theme foundations.
   - Developed core student dashboard interfaces—including Today and Week schedule views—to streamline daily study workflows and session tracking while collaborating across engineering teams via GitHub and Slack.
 
